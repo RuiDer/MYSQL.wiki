@@ -45,5 +45,5 @@ MySQL
 >运算符是用来连接表达式中各个操作数的符号，其作用是用来指明对操作数所进行的运算，基本可以分为四类：算术运算符、比较运算符、逻辑运算符
 >和位运算符。
 
-##　[MySQL 入门（十二）—— MySQL内部函数](http://blog.csdn.net/lipengcn/article/details/51142307)
+## [MySQL 入门（十二）—— MySQL内部函数](http://blog.csdn.net/lipengcn/article/details/51142307)
 >丰富的函数可以简化用户的操作，让操作更加灵活，此外，由于函数的执行速度非常快，还可以提高MySQL的处理速度。 前面介绍到的Select语句及＞>其条件表达式，Insert、Update和Delete语...
